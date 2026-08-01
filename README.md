@@ -4,6 +4,8 @@
 
 [![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/pocketbase-standalone)
 
+> **Nota:** publicado no marketplace — [railway.com/deploy/pocketbase-standalone](https://railway.com/deploy/pocketbase-standalone)
+
 ## Stack
 
 - **PocketBase 0.39** — binário oficial pinado (Dockerfile baixa do release GitHub, multi-arch amd64/arm64)
