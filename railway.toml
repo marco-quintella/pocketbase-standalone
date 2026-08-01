@@ -11,7 +11,7 @@ restartPolicyMaxRetries = 10
 
 # ⚠️ PORT=8090 é OBRIGATÓRIO como variável do serviço (default no wizard):
 # o Railway roteia healthcheck/tráfego pela env var PORT e NÃO pelo EXPOSE
-# do Dockerfile (validado em deploy real no kaneo-postgres).
+# do Dockerfile (validado em deploy real).
 # ⚠️ VOLUME: montar /pb_data (SQLite + uploads). Sem volume, os dados morrem
 # a cada redeploy. Adicionar volume no dashboard do projeto.
 
